@@ -1,1 +1,0 @@
-* [Entwicklung](https://github.com/pheru/mp3manager/wiki/entwicklung)
